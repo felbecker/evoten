@@ -1,5 +1,7 @@
 # evoten
 
+⚠️ Moved to https://github.com/Gaius-Augustus/evoten
+
 Find the documentation [here](https://felbecker.github.io/evoten/).
 
 Vectorized computation of tree likelihoods.
